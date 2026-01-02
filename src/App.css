@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  background-color: #f0f2f5;
+  font-family: 'Poppins', sans-serif;
+  padding-top: 100px; /* Navbar ke niche content dikhane ke liye */
+}
+
+.navbar {
+  display: flex;
+  justify-content: flex-start; /* Links ko gap dene ke liye left se start */
+  align-items: center;
+  padding: 30px 50px; /* Padding-top 30px ismein cover ho gaya */
+  
+  /* Dark Purple Gradient Background */
+  background: linear-gradient(90deg, #4b0082, #2d004d); 
+  
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  position: fixed; /* Top par fix karne ke liye */
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+
+.navbar h2 { 
+  color: white; 
+  margin: 0; 
+  font-size: 35px;
+  margin-right: 300px; /* My Site aur Home ke beech 300px ka gap */
+}
+
+.navbar div a {
+  text-decoration: none;
+  color: white; /* Font color white */
+  margin-right: 40px;
+  font-weight: 500;
+  transition: 0.3s;
+  font-size: 18px;
+  padding-right: 260px;
+}
+
+.navbar div a:hover { 
+  color: #d1b3ff; /* Hover par halka purple */
+}
+
+/* Home Page Content Styling */
+.home-content {
+  max-width: 800px;
+   margin-left: 185px;
+  text-align: center;
+  line-height: 1.8;
+  color: #2c3e50;
+  padding: 20px;
+ 
+}
